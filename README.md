@@ -1,8 +1,10 @@
 # CodeLens AI
 
+🔗 **Live App:** [https://codelens-ai-app.vercel.app/](https://codelens-ai-app.vercel.app/)
+
 **CodeLens AI** is a full-stack AI-powered code review and optimization web application built with Next.js (App Router), Tailwind CSS, and the Google GenAI SDK.
 
-Developers can paste source code in multiple languages, pick a review focus, and receive structured, real-time streaming feedback covering code quality scoring, bug and edge-case detection, security checks, Big-O complexity analysis, and refactored code—without leaving a clean dashboard workspace.
+Developers can open the [live application](https://codelens-ai-app.vercel.app/), paste source code in multiple languages, pick a review focus, and receive structured, real-time streaming feedback covering code quality scoring, bug and edge-case detection, security checks, Big-O complexity analysis, and refactored code—without leaving a clean dashboard workspace.
 
 ---
 
@@ -69,7 +71,16 @@ Developers can paste source code in multiple languages, pick a review focus, and
 
 ---
 
-## Local Setup & Installation
+## Deployment
+
+**CodeLens AI** is deployed in production on **Vercel** at [https://codelens-ai-app.vercel.app/](https://codelens-ai-app.vercel.app/).
+
+- **Server-Side Secrets:** `GEMINI_API_KEY` is stored as an encrypted Vercel environment variable and accessed only on the server inside `app/api/review/route.js`.
+- **Automatic Builds:** Production builds run `next build` on Vercel with zero client-side exposure of API credentials.
+
+---
+
+## Local Development Setup
 
 ### Prerequisites
 
