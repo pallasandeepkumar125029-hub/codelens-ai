@@ -33,27 +33,7 @@ lib/
   constants.js            # Languages, review modes, 8000-char limit, sample code snippets
 ```
 
-## Running locally
+## Conclusion 
+CodeLens AI empowers developers to catch logical bugs, eliminate security vulnerabilities, and optimize time and space complexity before shipping to production. Paste any snippet to get instant quality scoring and actionable refactoring recommendations.
 
-You'll need Node.js (18.18+) and a Google AI Studio API key.
 
-1. Clone the repo and install packages:
-   ```bash
-   git clone https://github.com/pallasandeepkumar125029-hub/codelens-ai.git
-   cd codelens-ai
-   npm install
-   ```
-
-2. Create a `.env.local` file in the project root with your key (`.env*` is already in `.gitignore`):
-   ```env
-   GEMINI_API_KEY=your_api_key_here
-   ```
-
-3. Start the dev server:
-   ```bash
-   npm run dev
-   ```
-
-4. Open `http://localhost:3000`.
-
-You can also run `npm run lint` or `npm run build` to check for lint/build issues.
